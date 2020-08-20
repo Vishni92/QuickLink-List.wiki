@@ -7,5 +7,5 @@ And here is the way to create your Quick Links List. First, you want to create a
 > 1. Open with NewTab
 > 1. Customize with your preferred sizes
 
-The format expects the following fields:
+
 
